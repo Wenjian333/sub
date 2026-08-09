@@ -1,8 +1,0 @@
-﻿feature,feature_display,mean_abs_shap,ratio,order
-jcll,Influent flow rate,24.114378,0.34134963,1
-sw,Water temperature,17.05413,0.24140872,2
-ddl,Electrical conductivity,6.6366944,0.09394533,3
-yszd,Raw water turbidity,6.559531,0.092853054,4
-hyl,Oxygen consumption,6.421331,0.09089676,5
-pH,pH,5.8325334,0.082562074,6
-zl,Total phosphorus,4.0256214,0.056984443,7

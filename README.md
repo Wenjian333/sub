@@ -1,25 +1,13 @@
-# Deep Learning-Based Feedforward-Cascade Control
+# Public Code and Data
 
-This repository contains code and data used for the manuscript "Deep Learning-Based Feedforward-Cascade Control for Coagulant Dosing in a Drinking Water Treatment Plant".
+This repository contains the core code and field data used for the manuscript and supporting information.
 
-The materials are organized by manuscript figure, supplementary figure, and table. Each folder contains the corresponding code, data, or result files needed for that part of the study.
+## Contents
 
-## Folder Contents
+- `data preprocessing&modeling data`: field data and preprocessing script.
+- `model training`: DA-RNN model training code  for sedimentation effluent turbidity, mid-sedimentation turbidity, and coagulant dosage.
+- `woa optimization`: WOA search code for DA-RNN hyperparameter optimization.
+- `shap interpretation`: SHAP analysis code.
+- `rainfall event attention`: attention-weight extraction code.
+- `non probabilistic correlation`: non-probabilistic sensitivity analysis code.
 
-- `data-preprocessing-and-modeling-data`: data preprocessing records and modeling datasets.
-- `figure2-prediction-curves`: prediction-curve data and code.
-- `figure3-shap-interpretation`: SHAP feature-interpretation data and code.
-- `figure4-parallel-control-comparison`: parallel-control comparison data and code.
-- `figure5-rainfall-event-attention`: rainfall-event attention data and code.
-- `figures-s4-s6-woa-convergence`: WOA convergence code.
-- `figure-s8-raw-water-condition-comparison`: raw-water condition comparison data and code.
-- `figure-s9-lag-correlation`: lag-correlation data and code.
-- `table1-field-performance`, `table-s1-non-probabilistic-correlation`, `table-s3-orthogonal-optimization-results`, `table-s5-model-comparison`: table data and calculation files.
-
-## Environment
-
-The code was organized for Python in the `Timesnet` conda environment. Main packages include `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `torch`, `xgboost`, and `shap`.
-
-## Usage
-
-Run scripts from their own folders so that local relative paths can find the accompanying data files.

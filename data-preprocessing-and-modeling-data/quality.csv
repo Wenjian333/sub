@@ -1,9 +1,0 @@
-metric,value
-rawrows,292241.0
-expectedminutes,306720.0
-observedminutes,292228.0
-availabilitypercent,95.275
-isolationforestcandidates,8767.0
-replacedspikecells,197.0
-completeafterprocessing,292299.0
-eligibleaftersegmentfilter,292289.0
