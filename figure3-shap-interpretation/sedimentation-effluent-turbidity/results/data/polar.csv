@@ -1,0 +1,9 @@
+﻿feature,feature_display,mean_abs_shap,ratio,order
+jcsy_ph,pH,0.040835857,0.2632002,1
+cdcjsll_2_1,Influent flow rate,0.03545429,0.22851427,2
+cdcjfl_2_1,Coagulant dosage,0.022857895,0.14732645,3
+jcsy_ddl,Electrical conductivity,0.018005192,0.11604924,4
+jcsy_zd,Raw water turbidity,0.014703737,0.0947703,5
+jcsy_hyl,Oxygen consumption,0.009219066,0.059419837,6
+jcsy_sw,Water temperature,0.008592432,0.05538098,7
+jcsy_tp,Total phosphorus,0.005482852,0.035338737,8

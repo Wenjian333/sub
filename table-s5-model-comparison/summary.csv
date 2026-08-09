@@ -1,0 +1,10 @@
+task,model,rmse,mape,r2
+Effluent turbidity,WOA-DA-RNN,0.018,1.29,0.965
+Effluent turbidity,LSTM,0.023,3.22,0.887
+Effluent turbidity,RF,0.038,5.09,0.736
+Mid-sedimentation turbidity,WOA-DA-RNN,0.020,1.05,0.984
+Mid-sedimentation turbidity,LSTM,0.036,3.74,0.837
+Mid-sedimentation turbidity,RF,0.035,3.56,0.850
+Coagulant dosage,WOA-DA-RNN,3.86,1.07,0.971
+Coagulant dosage,LSTM,9.65,2.34,0.880
+Coagulant dosage,RF,12.92,3.22,0.780

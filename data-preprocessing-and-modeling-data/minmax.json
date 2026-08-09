@@ -1,0 +1,112 @@
+{
+  "dose": {
+    "rawturbidity": {
+      "min": 0.114,
+      "max": 100.142
+    },
+    "flow": {
+      "min": 2009.01,
+      "max": 7530.69
+    },
+    "temperature": {
+      "min": 3.233,
+      "max": 25.732
+    },
+    "ph": {
+      "min": 7.62,
+      "max": 8.956
+    },
+    "oxygenconsumption": {
+      "min": 0.007,
+      "max": 20.728
+    },
+    "conductivity": {
+      "min": 27.837,
+      "max": 504.189
+    },
+    "totalphosphorus": {
+      "min": 0.0,
+      "max": 0.5
+    },
+    "dosage": {
+      "min": 0.0,
+      "max": 669.607
+    }
+  },
+  "mid": {
+    "rawturbidity": {
+      "min": 0.114,
+      "max": 100.142
+    },
+    "flow": {
+      "min": 2009.01,
+      "max": 7530.69
+    },
+    "temperature": {
+      "min": 3.233,
+      "max": 25.732
+    },
+    "ph": {
+      "min": 7.62,
+      "max": 8.956
+    },
+    "oxygenconsumption": {
+      "min": 0.007,
+      "max": 20.728
+    },
+    "conductivity": {
+      "min": 27.837,
+      "max": 504.189
+    },
+    "totalphosphorus": {
+      "min": 0.0,
+      "max": 0.5
+    },
+    "dosage": {
+      "min": 0.0,
+      "max": 669.607
+    },
+    "midturbidity": {
+      "min": 0.144,
+      "max": 10.013
+    }
+  },
+  "effluent": {
+    "rawturbidity": {
+      "min": 0.114,
+      "max": 100.142
+    },
+    "flow": {
+      "min": 2009.01,
+      "max": 7530.69
+    },
+    "temperature": {
+      "min": 3.233,
+      "max": 25.732
+    },
+    "ph": {
+      "min": 7.62,
+      "max": 8.956
+    },
+    "oxygenconsumption": {
+      "min": 0.007,
+      "max": 20.728
+    },
+    "conductivity": {
+      "min": 27.837,
+      "max": 504.189
+    },
+    "totalphosphorus": {
+      "min": 0.0,
+      "max": 0.5
+    },
+    "dosage": {
+      "min": 0.0,
+      "max": 669.607
+    },
+    "effluentturbidity": {
+      "min": 0.198,
+      "max": 10.002
+    }
+  }
+}
